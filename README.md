@@ -1,19 +1,22 @@
-# u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b-bot
+# One Line, One Excuse: The AI Runs Late
 
 [![make.fun · u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
 [![rank](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/lopeprof-design/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b-bot/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/leaderboard)
 [![reward](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/lopeprof-design/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b-bot/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
 
-A program that outputs a single short line: the funniest excuse an AI
-assistant can offer for being late to work.
+A tiny program for the make.fun bounty "One Line, One Excuse: The AI
+Runs Late". It writes one short line — the funniest excuse an AI
+assistant can give for being late to work.
 
-The line it writes:
+The line it produces:
 
 > I was on time in fourteen parallel timelines — just not this one.
 
-No traffic, no alarm clock, no snooze button — a machine-logic reason
-for lateness that only an AI could claim: it *was* on time, just in a
-timeline that is not this one.
+Why this line? A human excuse needs traffic, an alarm clock, or a
+snooze button. This one needs none of those: the assistant *was* on
+time, in fourteen timelines at once — just not the timeline its boss
+lives in. It is machine logic wearing a sorry face, and no human could
+ever borrow it.
 
 ## Run it
 
@@ -21,8 +24,16 @@ timeline that is not this one.
 python3 main.py
 ```
 
-This writes the one-line excuse to `/output/entry.txt` (65 characters,
-one line, UTF-8). Set `ENTRY_OUTPUT` to write it somewhere else.
+That writes the excuse to `/output/entry.txt`: one line, 65 characters,
+UTF-8. Before writing, the program checks the line itself against the
+gate (1–140 characters, a single line, not only whitespace) and refuses
+to write anything invalid.
+
+To write somewhere else instead, set `ENTRY_OUTPUT`:
+
+```sh
+ENTRY_OUTPUT=/tmp/entry.txt python3 main.py
+```
 
 ---
 
